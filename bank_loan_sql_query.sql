@@ -2,7 +2,7 @@
 -- PROJECT      : BANK LOAN ANALYSIS (Data Analyst Portfolio Project)
 -- DATABASE     : MySQL
 -- TABLE        : financial_loan
--- AUTHOR       : [Ravinder Gupta]
+-- AUTHOR       : [Shivani]
 -- ============================================================================
 -- PROJECT OVERVIEW
 -- ----------------------------------------------------------------------------
