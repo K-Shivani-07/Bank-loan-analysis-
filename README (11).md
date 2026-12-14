@@ -204,10 +204,4 @@ bank-loan-analysis-sql-powerbi-python/
 
 ---
 
-## 👨‍💼 Author & Contact
-**Ravinder Gupta**  
-*Independent Analytics Consultant | Data & BI Analyst*  
-- 📍 **Location:** Gurugram (Delhi-NCR), India  
-- 🌐 **Portfolio:** [ravinder0710.github.io](https://ravinder0710.github.io)  
-- 📧 **Email:** [iamravindergupta17@gmail.com](mailto:iamravindergupta17@gmail.com)  
-- 🐙 **GitHub:** [github.com/ravinder0710](https://github.com/ravinder0710)
+
