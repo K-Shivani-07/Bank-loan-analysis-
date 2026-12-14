@@ -1,7 +1,7 @@
 # ==============================================================================
 # .gitignore for Bank Loan Analytics & Risk Portfolio Workflow
 # Stack  : MySQL, Power BI (.pbix), Python, Jupyter Notebooks
-# Author : Ravinder Gupta (https://github.com/ravinder0710)
+# Author : Shivani
 # ==============================================================================
 
 # --- Jupyter Notebook Checkpoints & Cache ---
