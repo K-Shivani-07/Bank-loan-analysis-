@@ -172,21 +172,16 @@ bank-loan-analysis-sql-powerbi-python/
 
 ## 🚀 How to Run & Replicate
 
-1. **Clone the Repository:**
-   ```bash
-   git clone https://github.com/ravinder0710/bank-loan-analysis-sql-powerbi-python.git
-   cd bank-loan-analysis-sql-powerbi-python
-   ```
 
-2. **Execute MySQL Queries:**
+1. **Execute MySQL Queries:**
    - Open MySQL Workbench or your favorite SQL client.
    - Run `bank_loan_sql_query.sql` to generate all 37 analytical tables and MTD/PMTD metrics.
 
-3. **Open Power BI Dashboard:**
+2. **Open Power BI Dashboard:**
    - Launch Microsoft Power BI Desktop.
    - Open `bank_loan_data.pbix` and refresh connection to your MySQL instance or source CSV.
 
-4. **Run Python Exploratory Analysis:**
+3. **Run Python Exploratory Analysis:**
    ```bash
    pip install -r requirements.txt
    jupyter notebook "Bank Loan Analysis.ipynb"
