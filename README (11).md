@@ -1,15 +1,5 @@
 # 🏦 Bank Loan Analytics — Credit Risk & Portfolio Reconciliation
-### 35+ MySQL Queries · Power BI & Tableau Dashboards · UAT-Style Python Validation (100% Metric Parity)
-**Stack:** MySQL · Power BI · Python (Pandas, Plotly, Seaborn) · Tableau · DAX · Data Validation
 
-[![Live Case Study](https://img.shields.io/badge/Live_Case_Study-ravinder0710.github.io-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ravinder0710.github.io/bank-loan-project.html)
-[![MySQL](https://img.shields.io/badge/MySQL-8.0%2B-4479A1?style=for-the-badge&logo=mysql&logoColor=white)](https://www.mysql.com/)
-[![Power BI](https://img.shields.io/badge/Power_BI-Interactive_Dashboards-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://powerbi.microsoft.com/)
-[![Tableau](https://img.shields.io/badge/Tableau-Portfolio_Views-E97627?style=for-the-badge&logo=tableau&logoColor=white)](https://www.tableau.com/)
-[![Python](https://img.shields.io/badge/Python-EDA_&_UAT_Validation-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-[![DAX](https://img.shields.io/badge/DAX-Time_Intelligence-orange?style=for-the-badge)](https://learn.microsoft.com/en-us/dax/)
-
----
 
 ## 📌 Executive Summary & Business Impact
 Investigated loan portfolio quality, repayment performance, and recovery risks across **38K+ (38,576) loan records** to identify potential areas of credit risk:
